@@ -1,0 +1,21 @@
+﻿# --- IDE ---
+.vs/
+**/.vs/
+.vscode/
+*.user
+*.suo
+*.log
+
+# --- .NET / C# ---
+**/bin/
+**/obj/
+
+# --- Node / Angular ---
+**/node_modules/
+**/dist/
+**/.angular/
+frontend/.env
+frontend/.cache/
+
+# --- Secrets locales ---
+backend/appsettings.Development.json
